@@ -4,6 +4,7 @@
 > منصة مساعدة لفنيّي صيانة أجهزة Apple لتحليل سجلات الأعطال وفهم المؤشرات الفنية بطريقة أوضح.
 
 **الموقع الرسمي:** https://ipaniclab.vercel.app/
+<img width="692" height="543" alt="image" src="https://github.com/user-attachments/assets/ccd45331-c2e9-4847-a690-d46d77b53d68" />
 
 ---
 
@@ -34,6 +35,9 @@
 ## ما المشكلة التي تحلها iPanic Lab؟
 
 قد تحتوي سجلات الأعطال على بيانات تقنية طويلة ومصطلحات يصعب تفسيرها بسرعة، وقد يحتاج الفني إلى البحث في مصادر متعددة لفهم معنى رسالة معينة أو تحديد الجزء الذي يستحق الفحص.
+
+<img width="692" height="514" alt="image" src="https://github.com/user-attachments/assets/4e26b8c1-37f9-4eb7-be87-f0170c4bbde2" />
+<img width="685" height="537" alt="image" src="https://github.com/user-attachments/assets/2486918a-5df5-42d0-bbff-b8ad76dd5936" />
 
 تجمع iPanic Lab أدوات ومعلومات مساعدة في مكان واحد بهدف:
 
@@ -125,6 +129,7 @@
 ## اللغات
 
 تسعى iPanic Lab إلى إتاحة تجربة متعددة اللغات لتسهيل الوصول إلى الأدوات والمعلومات الفنية للمستخدمين من مختلف البلدان. قد يختلف توفر اللغات أو اكتمال ترجمة بعض الأقسام بحسب تحديثات المنصة.
+<img width="1280" height="582" alt="image" src="https://github.com/user-attachments/assets/f2e84cdb-9d82-4f45-9272-a6700fb53ecb" />
 
 ## عن المطوّر
 
